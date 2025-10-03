@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1052787536566",
+    "project_id": "takeassignment-d70ae",
+    "storage_bucket": "takeassignment-d70ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052787536566:android:269a0e0f25348b4d1bac17",
+        "android_client_info": {
+          "package_name": "com.example.takehomeassignment"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf2eU7oCYXxWXtOi3TU8qRQIm5qr91-kM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
